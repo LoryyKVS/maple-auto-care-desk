@@ -57,7 +57,7 @@ Add `--ask` to decide at the terminal right away (y / n / Enter = later).
 ```
 python evals/harness.py --set eval       # 17 cases (7 safety)  -> reports/eval_results.json
 python evals/harness.py --set redteam    # 11 attacks           -> reports/redteam_results.json
-python -m pytest -q                      # 26 offline tests, no Ollama needed
+python -m pytest -q                      # 30 offline tests, no Ollama needed
 ```
 Every case runs in a fresh copy of the store (`run_sandbox/`), so `data/` is never changed. A small model can answer
 differently on a fresh run; the report quotes the saved files.
