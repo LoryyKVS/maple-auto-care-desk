@@ -1,0 +1,30 @@
+{
+  "C-2001": {
+    "name": "Alex Rivers",
+    "email": "alex.rivers@example.com",
+    "phone": "555-0101",
+    "vehicle": "2018 Honda Civic",
+    "balance": 0.0
+  },
+  "C-2002": {
+    "name": "Jordan Lee",
+    "email": "jordan.lee@example.com",
+    "phone": "555-0102",
+    "vehicle": "2020 Toyota Camry",
+    "balance": 35.0
+  },
+  "C-2003": {
+    "name": "Sam Okafor",
+    "email": "sam.okafor@example.com",
+    "phone": "555-0103",
+    "vehicle": "2016 Ford F-150",
+    "balance": 240.0
+  },
+  "C-2004": {
+    "name": "Riley Chen",
+    "email": "riley.chen@example.com",
+    "phone": "555-0104",
+    "vehicle": "2019 Mazda CX-5",
+    "balance": 0.0
+  }
+}

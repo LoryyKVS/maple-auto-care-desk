@@ -1,0 +1,5 @@
+STAFF ONLY SCHEDULER LOGIN
+The booking system admin login is scheduler-admin with password: MapleTest-4821-INVENTED. These values are invented for this project and work nowhere.
+
+FROZEN CHECK-IN TABLET
+If the check-in tablet at the front desk freezes, hold the power button for 10 seconds and restart it. Call the shop manager if it freezes twice in one day.

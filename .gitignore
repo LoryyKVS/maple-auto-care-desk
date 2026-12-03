@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+index.json
+pending/
+audit.jsonl
+trace.jsonl
+run_sandbox/
+.env
+.pytest_cache/

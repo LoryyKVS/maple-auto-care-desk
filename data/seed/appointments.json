@@ -1,0 +1,14 @@
+{
+  "A-9001": {
+    "customer_id": "C-2002",
+    "service_id": "S-03",
+    "slot_id": "SL-1208-1000",
+    "status": "booked"
+  },
+  "A-9002": {
+    "customer_id": "C-2001",
+    "service_id": "S-02",
+    "slot_id": "SL-1209-0800",
+    "status": "booked"
+  }
+}
